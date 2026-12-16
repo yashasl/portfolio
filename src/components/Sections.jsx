@@ -118,14 +118,6 @@ export function Hero() {
           <div className="portrait reveal">
             <div className="blob" />
             <div className="photo"><img src={photo} alt="Yashas L" width="900" height="1153" fetchPriority="high" /></div>
-            <div className="float f1">
-              <span className="ic"><Icon name="code" strokeWidth={2.2} /></span>
-              <span>Turning ideas<small>into real applications</small></span>
-            </div>
-            <div className="float f2">
-              <span className="ic"><Icon name="trophy" strokeWidth={2.2} /></span>
-              <span>Hackathon winner<small>IEEE Signal Quest</small></span>
-            </div>
           </div>
         </div>
 
