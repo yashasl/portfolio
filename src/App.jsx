@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import {
-  Navbar, Hero, About, Skills, Experience, Project, Achievements, Education, Contact, Footer,
+  Navbar, Hero, About, Skills, Experience, Project, Achievements, Contact, Footer,
 } from './components/Sections.jsx'
 
 export default function App() {
@@ -29,7 +29,6 @@ export default function App() {
         <Experience />
         <Project />
         <Achievements />
-        <Education />
         <Contact />
       </main>
       <Footer />

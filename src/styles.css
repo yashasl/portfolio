@@ -159,17 +159,6 @@
   .ach-card h3{font-size:20px;font-weight:700}
   .ach-card p{color:var(--ink-2);font-size:14.5px;margin-top:6px}
 
-  /* education */
-  .edu{display:grid;gap:14px}
-  .edu-row{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;box-shadow:var(--shadow)}
-  .edu-row .ic{width:46px;height:46px;border-radius:12px;background:var(--y-soft);color:var(--y-deep);display:grid;place-items:center}
-  .edu-row .ic svg{width:22px;height:22px}
-  .edu-row h3{font-size:16px;font-weight:700}
-  .edu-row p{font-size:13.5px;color:var(--muted)}
-  .edu-row .score{text-align:right}
-  .edu-row .score b{display:block;font-size:20px;font-weight:800;color:var(--ink)}
-  .edu-row .score small{color:var(--muted);font-size:12px}
-
   /* contact */
   .contact{padding:0 0 72px}
   .cta-box{background:linear-gradient(120deg,#FFE58F,#FFD24D 50%,#FFC21A);border-radius:28px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:28px;position:relative;overflow:hidden}
@@ -179,7 +168,9 @@
   .cta-box .btn-o{border-color:#fff}
   .cta-box .btn-dark{background:var(--ink);color:#fff}
   .cta-box .btn-dark:hover{transform:translateY(-2px)}
-  .cta-actions{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+  .cta-actions{display:grid;grid-template-columns:auto auto;gap:12px;position:relative;z-index:1;flex:none}
+  .cta-actions .btn{justify-content:center}
+  .cta-actions .btn:last-child{grid-column:1 / -1}
 
   footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(--muted)}
   footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -215,6 +206,8 @@
     .edu-row .score{grid-column:2;text-align:left}
     .p-body{padding:24px}
     .float{display:none}
+    .cta-actions{grid-template-columns:1fr;width:100%}
+    .cta-box{padding:28px 22px}
   }
 
 .cta-box .together{color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.08)}

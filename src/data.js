@@ -7,6 +7,7 @@ export const profile = {
   location: 'Bengaluru, Karnataka',
   linkedin: 'https://www.linkedin.com/in/yashas-l-799407331/',
   github: 'https://github.com/yashasl',
+  resume: './Yashas_L_Resume.pdf',
   roles: ['CSE Student', 'Full-Stack Developer', 'Open Source'],
   lead:
     'I build full-stack web apps and AI-powered tools, from MERN dashboards to RAG pipelines and real-time collaborative systems. Currently studying Computer Science at Don Bosco Institute of Technology, Bengaluru.',
@@ -14,10 +15,10 @@ export const profile = {
     "I'm a Computer Science and Engineering student (batch of 2028) at Don Bosco Institute of Technology. I like building things end to end: React front ends, Node and Python back ends, and the data layer underneath. Lately I've been working on retrieval-augmented generation, and on SyncPad, a real-time collaborative editor with a CRDT I wrote from scratch. I'm a founding core member of the Open Source Student Club at DBIT and run Linux as my daily driver.",
 }
 
-export const navLinks = ['Home', 'About', 'Skills', 'Experience', 'Project', 'Achievements', 'Education', 'Contact']
+export const navLinks = ['Home', 'About', 'Skills', 'Experience', 'Project', 'Achievements', 'Contact']
 
 export const stats = [
-  { value: 9.47, decimals: 2, label: 'CGPA, B.E. CSE' },
+  { value: 1, label: 'Internship completed' },
   { value: 9, suffix: '+', label: 'Hackathons competed' },
   { value: 2, label: 'Podium finishes' },
   { value: 15, suffix: '+', label: 'Repos on GitHub' },
@@ -27,8 +28,8 @@ export const info = [
   { icon: 'user', label: 'Name', value: 'Yashas L' },
   { icon: 'mail', label: 'Email', value: 'yashasl2006@gmail.com' },
   { icon: 'pin', label: 'Location', value: 'Bengaluru, Karnataka' },
-  { icon: 'cap', label: 'Education', value: 'B.E. CSE (2024–2028), DBIT' },
-  { icon: 'bars', label: 'CGPA', value: '9.47 / 10' },
+  { icon: 'code', label: 'Role', value: 'Full-Stack Developer' },
+  { icon: 'bars', label: 'Focus', value: 'MERN, RAG & real-time systems' },
   { icon: 'globe', label: 'Community', value: 'Founding Core Member, OSSC' },
 ]
 
@@ -139,10 +140,4 @@ export const achievements = [
     title: '3rd Place, Vignanotsava 2025',
     text: 'Interdisciplinary Science and Innovation Fest, placing third with an IoT-based radar system.',
   },
-]
-
-export const education = [
-  { icon: 'cap', title: 'B.E. Computer Science and Engineering', place: 'Don Bosco Institute of Technology, Bengaluru · 2024 – 2028', score: '9.47', unit: 'CGPA' },
-  { icon: 'book', title: 'Class 12 (2nd PUC)', place: 'Mangalore Independent PU College · 2022 – 2024', score: '93.17%', unit: 'Percentage' },
-  { icon: 'book', title: 'Class 10 (SSLC)', place: 'Royal Public School · 2021 – 2022', score: '96.64%', unit: 'Percentage' },
 ]

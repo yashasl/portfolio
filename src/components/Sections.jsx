@@ -3,7 +3,7 @@ import photo from '../assets/yashas.webp'
 import { Icon, GitHubIcon, LinkedInIcon } from '../icons.jsx'
 import {
   profile, navLinks, stats, info, skillGroups, experience,
-  project, achievements, education,
+  project, achievements,
 } from '../data.js'
 
 const id = label => label.toLowerCase()
@@ -52,8 +52,8 @@ export function Navbar() {
             </li>
           ))}
         </ul>
-        <a href={profile.github} target="_blank" rel="noopener noreferrer" className="btn btn-y btn-sm nav-cta">
-          <GitHubIcon width="16" height="16" /> GitHub
+        <a href={profile.resume} download className="btn btn-y btn-sm nav-cta">
+          <Icon name="download" strokeWidth={2.2} /> Download CV
         </a>
         <button className="menu-btn" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(o => !o)}>
           <Icon name={open ? 'close' : 'menu'} size={24} />
@@ -106,7 +106,7 @@ export function Hero() {
             <p className="lead">{profile.lead}</p>
             <div className="cta">
               <a href="#project" className="btn btn-y">View My Project <Icon name="arrow" /></a>
-              <a href="#contact" className="btn btn-o">Contact Me</a>
+              <a href={profile.resume} target="_blank" rel="noopener noreferrer" className="btn btn-o">View Resume</a>
             </div>
             <div className="socials">
               <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><LinkedInIcon /></a>
@@ -331,26 +331,6 @@ export function Achievements() {
   )
 }
 
-/* ---------- Education ---------- */
-export function Education() {
-  return (
-    <section id="education" className="tint">
-      <div className="wrap">
-        <SectionHead eyebrow="Education" title="My" accent="Education" />
-        <div className="edu">
-          {education.map(e => (
-            <div className="edu-row reveal" key={e.title}>
-              <span className="ic"><Icon name={e.icon} /></span>
-              <div><h3>{e.title}</h3><p>{e.place}</p></div>
-              <div className="score"><b>{e.score}</b><small>{e.unit}</small></div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
 /* ---------- Contact + Footer ---------- */
 export function Contact() {
   return (
@@ -363,6 +343,7 @@ export function Contact() {
           </div>
           <div className="cta-actions">
             <a href={`mailto:${profile.email}`} className="btn btn-dark"><Icon name="mail" />Send Email</a>
+            <a href={profile.resume} download className="btn btn-o"><Icon name="download" />Download Resume</a>
             <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="btn btn-o"><LinkedInIcon />Connect on LinkedIn</a>
           </div>
         </div>
