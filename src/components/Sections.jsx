@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import Avatar from './Avatar.jsx'
+import photo from '../assets/yashas.webp'
 import { Icon, GitHubIcon, LinkedInIcon } from '../icons.jsx'
 import {
   profile, navLinks, stats, info, skillGroups, experience,
@@ -116,7 +116,8 @@ export function Hero() {
           </div>
 
           <div className="portrait reveal">
-            <div className="ring"><Avatar /></div>
+            <div className="blob" />
+            <div className="photo"><img src={photo} alt="Yashas L" width="900" height="1153" fetchPriority="high" /></div>
             <div className="float f1">
               <span className="ic"><Icon name="code" strokeWidth={2.2} /></span>
               <span>Turning ideas<small>into real applications</small></span>

@@ -50,17 +50,20 @@
   .socials a:hover{transform:translateY(-3px);background:var(--y-soft)}
   .socials svg{width:18px;height:18px}
 
-  .portrait{position:relative;justify-self:center;width:min(420px,100%);aspect-ratio:1}
-  .portrait .ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 200deg,var(--y),#FFE08A,var(--y-deep),var(--y));padding:10px;box-shadow:0 30px 60px rgba(245,168,0,.25)}
-  .portrait .ring::before{content:"";position:absolute;inset:-22px;border-radius:50%;border:2px dashed #F3D489;animation:spin 40s linear infinite}
+  .portrait{position:relative;justify-self:center;width:min(440px,100%);aspect-ratio:1/1.22;container-type:inline-size}
+  .blob{position:absolute;left:5%;bottom:0;width:90%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE58F 0%,#FFC21A 55%,#F5A800 100%);box-shadow:0 30px 60px rgba(245,168,0,.28)}
+  .blob::before{content:"";position:absolute;inset:-18px;border-radius:50%;border:2px dashed #F3D489;animation:spin 40s linear infinite}
   @keyframes spin{to{transform:rotate(360deg)}}
-  .portrait .avatar{width:100%;height:100%;display:block;border-radius:50%;border:6px solid #fff;background:#fff}
+  .photo{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;
+    -webkit-mask:radial-gradient(circle at 50% calc(100% - 45cqw),#000 45cqw,transparent calc(45cqw + 1px)),linear-gradient(#000,#000) top/100% calc(100% - 45cqw) no-repeat;
+    mask:radial-gradient(circle at 50% calc(100% - 45cqw),#000 45cqw,transparent calc(45cqw + 1px)),linear-gradient(#000,#000) top/100% calc(100% - 45cqw) no-repeat}
+  .photo img{width:90%;height:auto}
   .float{position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 30px rgba(17,17,17,.08);padding:12px 14px;font-size:13px;font-weight:600;display:flex;align-items:center;gap:10px;animation:bob 5s ease-in-out infinite}
   .float .ic{width:34px;height:34px;border-radius:10px;background:var(--y-soft);display:grid;place-items:center;color:var(--y-deep)}
   .float .ic svg{width:18px;height:18px}
   .float small{display:block;color:var(--muted);font-weight:500;font-size:11.5px}
-  .f1{left:-34px;top:16%}
-  .f2{right:-30px;bottom:14%;animation-delay:-2.5s}
+  .f1{left:-40px;top:38%}
+  .f2{right:-34px;bottom:16%;animation-delay:-2.5s}
   @keyframes bob{50%{transform:translateY(-8px)}}
 
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
